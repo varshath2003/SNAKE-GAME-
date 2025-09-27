@@ -1,0 +1,15 @@
+<div class="game-container">
+  <h1>Snake Game</h1>
+  <canvas #gameCanvas width="600" height="600"></canvas>
+  <div class="score">
+    <span>Score: </span><span>{{score}}</span>
+  </div>
+
+  <!-- On-screen buttons -->
+  <div class="controls">
+    <button (click)="changeDirectionByButton('UP')">↑</button><br>
+    <button (click)="changeDirectionByButton('LEFT')">←</button>
+    <button (click)="changeDirectionByButton('DOWN')">↓</button>
+    <button (click)="changeDirectionByButton('RIGHT')">→</button>
+  </div>
+</div>
